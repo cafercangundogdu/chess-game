@@ -1,19 +1,17 @@
 {
-    "compilerOptions": {
-        "experimentalDecorators": true,
-        "emitDecoratorMetadata": true,
-        "sourceMap": true,
-        "outDir": "dist",
-        "target": "ES2019",
-        "module": "CommonJS",
-        "moduleResolution": "Node",
-        "jsx": "react",
-        "esModuleInterop": true,
-    },
-    "include": [
-        "src/client",
-    ],
-    "exclude": [
-        //"src/client",
-    ],
+  "compilerOptions": {
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "sourceMap": true,
+    "outDir": "dist/service",
+    "target": "ES2019",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "jsx": "react",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true
+  },
+  "include": ["src"],
+  "exclude": ["src/client"]
 }
